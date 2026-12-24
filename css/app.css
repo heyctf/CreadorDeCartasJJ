@@ -87,3 +87,33 @@ code {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
     text-align: start;
 }
+/* /mazo y /mesa */
+.pagina { padding: 12px; font-family: sans-serif; }
+.pagina h2, .modal h2 { font-size: 1.1rem; margin: 4px 0; }
+.fila { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.fila input[type=number] { width: 4rem; }
+.activo { font-weight: bold; outline: 2px solid #333; }
+.botonArchivo { border: 1px solid #777; border-radius: 3px; padding: 1px 8px; background: #eee; cursor: pointer; }
+.columnas { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.rejilla { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0; }
+.rejilla figure, figure.mini { width: 150px; margin: 0; }
+.rejilla figure.mini, figure.mini { width: 120px; }
+figure img { width: 100%; }
+.zona { border: 2px dashed #888; border-radius: 6px; padding: 8px; margin: 8px 0; min-height: 90px; }
+.pilas { display: flex; flex-wrap: wrap; gap: 8px; }
+.pilas .zona { width: 190px; }
+.pilas > .zona > .carta { width: 100px; display: block; margin-bottom: 6px; }
+.ficha { width: 120px; }
+.cara { position: relative; transition: transform .15s; }
+.cara > .carta { width: 100%; display: block; cursor: grab; }
+.girada { width: 185px; }
+.girada .cara { width: 120px; margin: -28px auto; transform: rotate(90deg); }
+.girada .controles { margin-top: 34px; }
+.stats { position: absolute; right: 3%; bottom: 3%; background: #fff; border: 1px solid #000; border-radius: 4px; font-size: 12px; }
+.stats input { width: 22px; border: 0; padding: 0; text-align: center; }
+.puestos { position: absolute; top: 20%; left: 4px; display: flex; flex-direction: column; color: #fff; text-shadow: 0 0 3px #000; }
+.contador { width: 26px; height: 26px; object-fit: contain; cursor: pointer; }
+.detalle { position: fixed; right: 0; top: 0; bottom: 0; width: 260px; overflow: auto; background: #fff; border-left: 2px solid #333; padding: 10px; z-index: 10; }
+.detalle > img { width: 100%; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,.6); z-index: 20; display: flex; justify-content: center; align-items: center; }
+.modal > div { background: #fff; padding: 12px; width: 92vw; max-height: 90vh; overflow: auto; }
